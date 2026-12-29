@@ -1,3 +1,4 @@
+C|Chelsea|1119
 C|Arsenal|1339
 C|Man City|1497
 P|Alisson Becker|12|https://www.transfermarkt.com/alisson/profil/spieler/105470
