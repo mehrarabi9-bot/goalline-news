@@ -1,3 +1,4 @@
+P|Tyler Fletcher|2.5
 P|Carlos Baleba|60
 P|Andrey Santos|40
 P|Manuel Ugarte|18
