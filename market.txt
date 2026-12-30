@@ -1,3 +1,4 @@
+C|Napoli|380
 C|Parma|160
 C|Lazio|356
 C|Juventus|562
