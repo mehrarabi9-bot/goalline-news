@@ -1,3 +1,4 @@
+P|Ben Davies|2.5
 P|Tosin Adarabioyo|10
 P|Andrew Robertson|6
 P|Antonín Kinský|27
