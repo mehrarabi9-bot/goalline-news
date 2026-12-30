@@ -1,3 +1,4 @@
+P|Rúben Dias|45
 P|Marcus Bettinelli|0.2
 P|Rayan Aït Nouri|30
 P|Géronimo Rulli|3.5
