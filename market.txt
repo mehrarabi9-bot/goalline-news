@@ -1,3 +1,4 @@
+C|Estoril Praia|36
 C|Porto|482
 C|Sporting CP|423
 C|Rio Ave|39
