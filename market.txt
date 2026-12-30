@@ -1,3 +1,4 @@
+C|Brest|104
 C|Toulouse|152
 C|RB Leipzig|555
 C|Elversberg|82
