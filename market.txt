@@ -1,4 +1,4 @@
-C|Valencia|152
+C|Valencia|140
 C|Villarreal|404
 C|Real Sociedad|313
 C|Real Betis|279
