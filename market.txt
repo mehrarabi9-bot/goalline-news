@@ -1,3 +1,4 @@
+P|Marcus Bettinelli|0.2
 P|Géronimo Rulli|3.5
 P|Gianluigi Donnarumma|40
 P|Kostas Tsimikas|3.5
