@@ -1,3 +1,4 @@
+C|Brighton Hove|753
 C|Bournemouth|703
 P|Zadok Yohanna|25
 P|Charalampos Kostoulas|50
