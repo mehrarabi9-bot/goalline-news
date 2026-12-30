@@ -1,3 +1,4 @@
+P|Amad Diallo|40
 P|Benjamin Šeško|65
 P|Joshua Zirkzee|18
 P|Matheus Cunha|65
