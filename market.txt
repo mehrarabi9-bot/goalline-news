@@ -1,3 +1,4 @@
+C|RB Leipzig|555
 C|Elversberg|82
 C|SC Paderborn|67
 C|Union Berlin|100
