@@ -1,3 +1,4 @@
+P|Virgil van Dijk|12
 P|Milos Kerkez|40
 P|Conor Bradley|17
 P|Luke Chambers|1
