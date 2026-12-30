@@ -1,8 +1,8 @@
+C|Valencia|152
 C|Sevilla FC|191
 C|Celta|207
 C|Elche|84
 C|Alavés|80
-C|Valencia|140
 C|Villarreal|404
 C|Real Sociedad|313
 C|Real Betis|279
