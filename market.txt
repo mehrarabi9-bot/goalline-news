@@ -1,3 +1,4 @@
+C|Braga|154
 C|Marítimo|17
 C|Vitória SC|61
 C|Gil Vicente|30
