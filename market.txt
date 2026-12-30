@@ -1,3 +1,4 @@
+P|Joe Gomez|10
 P|Jeremie Frimpong|25
 P|Virgil van Dijk|12
 P|Milos Kerkez|40
