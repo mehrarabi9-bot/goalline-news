@@ -1,3 +1,4 @@
+C|Acad. Viseu|23
 C|SL Benfica|436
 C|Arouca|36
 C|Moreirense|28
