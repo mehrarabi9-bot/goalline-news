@@ -1,3 +1,4 @@
+P|Amadou Onana|40
 P|John McGinn|12
 P|Emiliano Buendía|15
 P|Boubacar Kamara|60
