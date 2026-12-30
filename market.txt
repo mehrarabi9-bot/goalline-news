@@ -1,3 +1,4 @@
+C|Leverkusen|533
 C|Hoffenheim|274
 C|1. FC Köln|164
 C|Como 1907|622
