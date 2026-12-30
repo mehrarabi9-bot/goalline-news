@@ -1,3 +1,4 @@
+C|Nice|178
 C|Lille|276
 C|Auxerre|105
 C|Marseille|206
