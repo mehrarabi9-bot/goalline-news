@@ -1,3 +1,4 @@
+C|Bologna|224
 C|Atalanta|426
 C|Roma|549
 C|Fiorentina|330
