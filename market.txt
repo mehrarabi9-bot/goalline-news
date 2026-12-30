@@ -1,3 +1,4 @@
+P|Tom Heaton|0.75
 P|Karl Darlow|0.2
 P|Dermot Mee|0.8
 P|Senne Lammens|30
