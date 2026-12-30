@@ -1,3 +1,4 @@
+P|Valentin Barco|40
 P|Romeo Lavia|35
 P|Mahdi Nicoll-Jazuli|4
 P|Pedro Neto|60
