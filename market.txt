@@ -1,3 +1,4 @@
+C|Casa Pia|27
 C|Braga|154
 C|Marítimo|17
 C|Vitória SC|61
