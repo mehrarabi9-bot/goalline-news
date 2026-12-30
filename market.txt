@@ -1,3 +1,4 @@
+C|Osasuna|
 C|Atleti|678
 C|Athletic|231
 C|Chelsea|1119
