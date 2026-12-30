@@ -1,3 +1,4 @@
+C|SC Paderborn|67
 C|Union Berlin|100
 C|Frankfurt|302
 C|M'gladbach|136
