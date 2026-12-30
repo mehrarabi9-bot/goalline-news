@@ -1,3 +1,4 @@
+C|Rio Ave|39
 C|Paris FC|232
 C|Strasbourg|308
 C|Monaco|375
