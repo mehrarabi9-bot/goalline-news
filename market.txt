@@ -1,3 +1,4 @@
+P|Luke Shaw|6.5
 P|Noussair Mazraoui|15
 P|Matthijs de Ligt|20
 P|Harry Maguire|6
