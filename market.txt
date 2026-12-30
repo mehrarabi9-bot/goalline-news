@@ -1,3 +1,4 @@
+P|John McGinn|12
 P|Emiliano Buendía|15
 P|Boubacar Kamara|60
 P|Ross Barkley|3.5
