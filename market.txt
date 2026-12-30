@@ -1,3 +1,4 @@
+C|Genoa|177
 C|Cagliari|148
 C|Bologna|224
 C|Atalanta|426
