@@ -1,3 +1,4 @@
+C|Strasbourg|308
 C|Monaco|375
 C|RC Lens|239
 C|Le Mans|43
