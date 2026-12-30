@@ -1,3 +1,4 @@
+P|Richarlison|10
 P|Omar Marmoush|45
 P|Dominic Solanke|22
 P|Luca Williams-Barnett|25
