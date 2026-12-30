@@ -1,3 +1,4 @@
+C|Le Havre|66
 C|Angers SCO|64
 C|Troyes|51
 C|Stade Rennais|251
