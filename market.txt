@@ -1,3 +1,4 @@
+P|Rico Lewis|25
 P|Matheus Nunes|40
 P|Rúben Dias|45
 P|Marcus Bettinelli|0.2
