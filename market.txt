@@ -1,3 +1,4 @@
+C|Málaga|70
 C|Getafe|91
 C|Espanyol|168
 C|Osasuna|79
