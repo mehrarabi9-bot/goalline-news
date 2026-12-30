@@ -1,3 +1,6 @@
+P|Mike Penders|25
+P|Emiliano Martínez|8
+P|Gabriel Slonina|2.5
 P|Brian Madjo|35
 P|Ibrahim M'Baye|50
 P|Alysson|30
