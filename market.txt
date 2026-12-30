@@ -1,3 +1,4 @@
+C|Troyes|51
 C|Stade Rennais|251
 C|Lorient|112
 C|Olympique Lyon|277
