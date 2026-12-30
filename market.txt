@@ -1,3 +1,4 @@
+P|Shea Lacey|15
 P|Patrick Dorgu|35
 P|Amad Diallo|40
 P|Benjamin Šeško|65
