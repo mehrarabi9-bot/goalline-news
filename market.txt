@@ -1,3 +1,4 @@
+C|Excelsior|20
 C|Twente|112
 C|Amadora|45
 C|Alverca|51
