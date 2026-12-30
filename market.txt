@@ -1,3 +1,4 @@
+P|Mykhailo Mudryk|10
 P|Mohammed Kudus|45
 P|Richarlison|10
 P|Omar Marmoush|45
