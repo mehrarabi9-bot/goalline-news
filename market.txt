@@ -1,3 +1,4 @@
+P|James Wright|0.2
 P|Marco Bizot|1
 P|Max Dowman|50
 P|Noni Madueke|50
