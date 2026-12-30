@@ -1,3 +1,4 @@
+P|Géronimo Rulli|3.5
 P|Gianluigi Donnarumma|40
 P|Kostas Tsimikas|3.5
 P|Harvey Davies|0.4
