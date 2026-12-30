@@ -1,3 +1,4 @@
+C|Real Sociedad|313
 C|Real Betis|279
 C|Levante|111
 C|Rayo Vallecano|105
