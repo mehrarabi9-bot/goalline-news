@@ -1,3 +1,4 @@
+C|Lorient|112
 C|Olympique Lyon|277
 C|Nice|178
 C|Lille|276
