@@ -1,4 +1,4 @@
-C|Santa Clara|
+C|Santa Clara|24
 C|CD Nacional|22
 C|Acad. Viseu|23
 C|SL Benfica|436
