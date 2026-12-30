@@ -1,3 +1,4 @@
+P|Malo Gusto|32
 P|Levi Colwill|50
 P|Jorrel Hato|45
 P|Marco Palestra|40
