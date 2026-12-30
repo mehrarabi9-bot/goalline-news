@@ -1,3 +1,4 @@
+C|Stuttgart|378
 C|HSV|147
 C|Schalke|69
 C|Dortmund|620
