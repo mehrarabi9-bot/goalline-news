@@ -1,3 +1,4 @@
+P|Conor Gallagher|30
 P|James Maddison|17
 P|Rodrigo Bentancur|15
 P|Dejan Kulusevski|13
