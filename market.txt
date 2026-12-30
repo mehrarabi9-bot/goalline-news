@@ -1,4 +1,4 @@
-P|Nico O'Reilly|
+P|Nico O'Reilly|65
 P|Rico Lewis|25
 P|Matheus Nunes|40
 P|Rúben Dias|45
