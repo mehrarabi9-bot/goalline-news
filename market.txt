@@ -1,3 +1,4 @@
+C|Frosinone|162
 C|Venezia FC|116
 C|Udinese|147
 C|Napoli|380
