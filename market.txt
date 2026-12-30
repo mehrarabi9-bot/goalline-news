@@ -1,3 +1,4 @@
+P|Giorgi Mamardashvili|25
 P|Wesley Fofana|30
 P|Reece James|50
 P|Maxence Lacroix|60
