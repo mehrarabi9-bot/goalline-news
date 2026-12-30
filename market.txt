@@ -1,3 +1,4 @@
+P|Zadok Yohanna|25
 P|Charalampos Kostoulas|50
 P|Promise Akinpelu|20
 P|Stefanos Tzimas|15
