@@ -1,3 +1,4 @@
+C|Auxerre|105
 C|Marseille|206
 C|Brest|104
 C|Toulouse|152
