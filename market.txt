@@ -1,3 +1,4 @@
+P|Jeremie Frimpong|25
 P|Virgil van Dijk|12
 P|Milos Kerkez|40
 P|Conor Bradley|17
