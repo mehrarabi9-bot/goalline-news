@@ -1,3 +1,4 @@
+C|Sparta|35
 C|Sittard|24
 C|NEC|58
 C|Telstar|10
