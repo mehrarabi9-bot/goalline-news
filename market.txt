@@ -1,3 +1,4 @@
+C|Sevilla FC|191
 C|Celta|207
 C|Elche|84
 C|Alavés|80
