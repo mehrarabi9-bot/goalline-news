@@ -1,3 +1,4 @@
+C|Rayo Vallecano|105
 C|Málaga|70
 C|Getafe|91
 C|Espanyol|168
