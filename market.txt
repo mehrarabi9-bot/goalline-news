@@ -1,3 +1,4 @@
+P|Leny Yoro|40
 P|Lisandro Martínez|35
 P|Diogo Dalot|23
 P|Luke Shaw|6.5
