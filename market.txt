@@ -1,4 +1,4 @@
-C|Freiburg|
+C|Freiburg|256
 C|Augsburg|195
 C|Mainz|142
 C|Bremen|137
