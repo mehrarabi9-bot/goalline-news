@@ -1,3 +1,4 @@
+C|Lazio|356
 C|Juventus|562
 C|Inter|712
 C|Genoa|177
