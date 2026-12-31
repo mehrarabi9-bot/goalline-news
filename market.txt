@@ -1,3 +1,4 @@
+P|Vitaly Janelt|25
 P|Josh Dasilva|1
 P|Benjamin Fredrick|1.2
 P|Jannik Schuster|22
