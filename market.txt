@@ -1,3 +1,4 @@
+P|Jair Cunha|45
 P|Luca Netz|7
 P|John Victor|2.5
 P|Neco Williams|35
