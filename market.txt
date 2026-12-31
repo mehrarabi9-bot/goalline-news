@@ -1,6 +1,6 @@
+P|Liam Delap|40
 P|Jair Paula|45
 P|John|2.5
-P|Liam Delap|
 P|Arnaud Kalimuendo|17
 P|Dan Ndoye|32
 P|Chris Wood|2.5
