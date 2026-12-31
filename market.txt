@@ -1,3 +1,4 @@
+P|Thiago|60
 P|Kevin Schade|55
 P|Callum Wilson|3.5
 P|Yegor Yarmolyuk|35
