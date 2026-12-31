@@ -1,3 +1,4 @@
+P|Malick Thiaw|50
 P|Amar Dedić|32
 P|Sven Botman|30
 P|Dan Burn|3.5
