@@ -1,3 +1,4 @@
+C|Fulham|425
 C|Ipswich Town|360
 C|Coventry City|332
 C|Hull City|314
