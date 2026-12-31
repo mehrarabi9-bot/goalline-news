@@ -1,3 +1,4 @@
+P|Nico Gonzalez|45
 P|Jacob Ramsey|30
 P|Joelinton|17
 P|Joe Willock|20
