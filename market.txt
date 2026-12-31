@@ -1,3 +1,4 @@
+P|James Wright|0.3
 P|Bazoumana Touré|40
 P|Matias Fernandez-Pardo|45
 P|William Osula|35
@@ -51,7 +52,6 @@ P|Fraser Forster|0.3
 P|Michele Di Gregorio|7
 C|Crystal Palace|550
 P|Alejandro Garnacho|15
-P|James Wright|0.4
 C|Aston Villa|664
 C|Newcastle|673
 C|Brighton Hove|753
