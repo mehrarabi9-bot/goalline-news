@@ -1,3 +1,4 @@
+P|Nicolò Savona|13
 P|Jair Cunha|45
 P|Luca Netz|7
 P|John Victor|2.5
