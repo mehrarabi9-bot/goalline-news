@@ -1,3 +1,4 @@
+P|Hugo Larsson|20
 P|Emile Smith Rowe|13
 P|Sander Berge|25
 P|Harrison Reed|1
