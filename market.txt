@@ -1,3 +1,4 @@
+P|Sean Longstaff|12
 P|Tarik Muharemović|55
 P|Melvin Bard|10
 P|Jaka Bijol|18
