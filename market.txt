@@ -1,3 +1,4 @@
+P|Tyrick Mitchell|25
 P|Chris Richards|28
 P|Takehiro Tomiyasu|4
 P|Ben Chilwell|5
