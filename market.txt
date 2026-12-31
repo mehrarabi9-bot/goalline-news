@@ -1,3 +1,4 @@
+P|Aladji Bamba|22
 P|Sean Steur|25
 P|Lewis Miley|35
 P|Nico Gonzalez|45
