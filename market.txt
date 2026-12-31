@@ -1,3 +1,4 @@
+P|Yegor Yarmolyuk|35
 P|Antoni Milambo|12
 P|Fabio Carvalho|8
 P|Mamadou Sangare|50
