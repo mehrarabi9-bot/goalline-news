@@ -1,4 +1,4 @@
-P|Aji Alese|
+P|Aji Alese|0.7
 P|Daniel Ballard|25
 P|Trai Hume|28
 P|Omar Alderete|9
