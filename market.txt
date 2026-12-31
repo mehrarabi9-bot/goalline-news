@@ -1,3 +1,4 @@
+P|Rodrigo Muniz|25
 P|Manuel Angel|4
 P|César Palacios|10
 P|Joshua King|50
