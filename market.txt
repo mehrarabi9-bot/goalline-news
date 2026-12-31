@@ -1,3 +1,4 @@
+P|Alvaro Rodriguez|20
 P|Ben Doak|15
 P|Daniel Jebbison|8
 P|Amine Adli|20
