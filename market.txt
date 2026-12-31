@@ -1,3 +1,4 @@
+P|John Victor|2.5
 P|Mathias Jensen|6.5
 P|Gustavo Gomes|5
 P|Kaye Furo|8
