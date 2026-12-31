@@ -1,3 +1,4 @@
+P|Leif Davis|25
 P|Cédric Kipré|2.5
 P|Dara O'Shea|20
 P|Issa Diop|10
