@@ -1,4 +1,4 @@
-P|Alex Cairns|0
+P|Alex Cairns|0.05
 P|Michael Zetterer|3
 C|Brentford|653
 C|Nottingham|572
