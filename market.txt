@@ -1,3 +1,4 @@
+P|Kiernan Dewsbury Hall|40
 P|Hayden Hackney|30
 P|James Garner|50
 P|Christian Nørgaard|4
