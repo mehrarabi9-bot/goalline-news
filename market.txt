@@ -1,3 +1,4 @@
+C|Coventry City|332
 C|Hull City|314
 C|Sunderland|466
 C|Leeds United|481
