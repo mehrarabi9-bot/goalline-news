@@ -1,3 +1,4 @@
+P|Ryan Yates|6
 P|Murillo|55
 P|Ousmane Diomande|40
 P|Nicolò Savona|13
