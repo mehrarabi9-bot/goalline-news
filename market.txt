@@ -1,3 +1,4 @@
+P|David Brooks|10
 P|Alex Toth|12
 P|Tyler Adams|35
 P|Ryan Christie|7
