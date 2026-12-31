@@ -1,3 +1,4 @@
+P|James Hill|40
 P|Max Aarons|2
 P|Đorđe Petrović|28
 P|Fraser Forster|0.3
