@@ -1,3 +1,4 @@
+P|Aaron Hickey|20
 P|Kristoffer Ajer|25
 P|Sepp van den Berg|30
 P|Rico Henry|8
