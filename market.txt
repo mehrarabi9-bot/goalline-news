@@ -1,3 +1,4 @@
+P|Marcus Tavernier|40
 P|David Brooks|10
 P|Alex Toth|12
 P|Tyler Adams|35
