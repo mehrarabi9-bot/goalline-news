@@ -1,3 +1,4 @@
+P|Mamadou Sangare|50
 P|Mikkel Damsgaard|30
 P|Vitaly Janelt|25
 P|Josh Dasilva|1
