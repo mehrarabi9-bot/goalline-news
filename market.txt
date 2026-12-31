@@ -1,3 +1,4 @@
+P|Abdoul Ouattara|23
 P|Jacob Greaves|15
 P|Leif Davis|25
 P|Cédric Kipré|2.5
