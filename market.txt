@@ -1,3 +1,4 @@
+P|Jayden Bogle|22
 P|Nico Elvedi|10
 P|James Trafford|40
 P|Alex Cairns|0.05
