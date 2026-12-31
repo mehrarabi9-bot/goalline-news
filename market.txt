@@ -1,3 +1,4 @@
+P|Dan Ndoye|32
 P|Chris Wood|2.5
 P|Callum Hudson-Odoi|2
 P|James McAtee|30
