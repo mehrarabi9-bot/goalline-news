@@ -1,3 +1,4 @@
+P|Dara O'Shea|20
 P|Issa Diop|10
 P|Darnell Furlong|2
 P|Kjell Scherpen|10
