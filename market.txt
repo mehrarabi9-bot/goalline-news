@@ -1,3 +1,4 @@
+P|Tarik Muharemović|55
 P|Melvin Bard|10
 P|Jaka Bijol|18
 P|Gabriel Gudmundsson|30
