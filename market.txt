@@ -1,3 +1,4 @@
+P|Kjell Scherpen|10
 P|Alex Palmer|0.8
 P|Christian Walton|3
 P|David Button|0.05
