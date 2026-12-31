@@ -1,3 +1,4 @@
+P|Rico Henry|8
 P|Hákon Rafn Valdimarsson|2.5
 P|Caoimhin Kelleher|32
 P|Ellery Balcombe|0.4
