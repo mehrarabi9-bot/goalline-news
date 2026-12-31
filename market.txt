@@ -1,5 +1,5 @@
-P|El Hadji Malick Diouf|35
 P|Ji-soo Kim|1.8
+P|El Hadji Malick Diouf|35
 P|Michael Kayode|50
 P|Keane Lewis-Potter|40
 P|Aaron Hickey|20
