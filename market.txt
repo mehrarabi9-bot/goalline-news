@@ -1,3 +1,4 @@
+P|Joe Willock|20
 P|Lewis Hall|65
 P|Valentino Livramento|40
 P|Malick Thiaw|50
