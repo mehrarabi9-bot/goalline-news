@@ -1,3 +1,4 @@
+P|Kaden Braithwaite|5
 P|Chizzy Ezenwata|800K
 P|Daniel Bentley|0.6
 P|Sindre Egeli|13
